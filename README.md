@@ -20,7 +20,7 @@ Originally from Balochistan, Pakistan, I'm particularly interested in using AI t
 - **AI & ML:** LangChain, AutoGen, RAG, MCP, Scikit-learn
 - **Languages:** Python, SQL, TypeScript
 - **Data:** Pandas, Spark, PostgreSQL, SQLite, Tableau, ArcGIS
-- **Cloud & Automation:** Google Cloud, Azure AI, Docker,Power Automate
+- **Cloud & Automation:** Google Cloud, Azure AI, Docker, Power Automate
 - **Development:** React, FastAPI, Streamlit, REST APIs
 
 ## Beyond Code
@@ -30,4 +30,4 @@ I'm also working on Khuwan, an initiative to introduce students in Balochistan t
 My interests include agentic AI, data engineering,responsible AI, economic development, and digital inclusion.
 
 ## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/hafsanawaz2000/) • [Email Me](hafsanawaz10@hotmail.com)
+[LinkedIn](https://www.linkedin.com/in/hafsanawaz2000/) • [Email Me](mailto:hafsanawaz10@hotmail.com)
