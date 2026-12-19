@@ -1,7 +1,7 @@
 ## Hi, I'm Hafsa 👋
 Senior Analyst Research & AI Innovation @ Gravity Research | Public Policy + Data Analytics (CMU)  
 
-My work focuses on identifying inefficiencies in existing business and research processes, designing data-driven solutions, and integrating AI to automate workflows, improve decision-making, and reduce manual effort. Outside of work, I build AI agents and applications, experiment with emerging technologies, and explore their practical use cases to solve real world problems.
+My work focuses on identifying inefficiencies in existing business and research processes, designing data-driven solutions, and integrating AI to automate workflows, improve decision-making, and reduce manual effort. Outside of work, I build AI agents and applications, experiment with emerging technologies, and explore their practical use cases to solve real-world problems.
 
 Originally from Balochistan, Pakistan, I'm particularly interested in using AI to address development challenges and expand access to technology in underserved communities.
 
